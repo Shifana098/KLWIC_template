@@ -5,7 +5,7 @@
 
 ## Basic Details
 
-**Team Name:** [Enter your team name]
+**Team Name:** Analytica
 
 **Team Members:**
 
